@@ -1,0 +1,30 @@
+### Git branch 전략
+
+- main : 개발이 완료된 산출물이 저장될 공간
+- develop : Android, Backend dev브랜치들이 merge될 브랜치
+- dev/and : Android 관련 feature 브랜치에서 구현된 기능들이 merge될 브랜치
+- dev/be : BackEnd 관련 feature 브랜치에서 구현된 기능들이 merge될 브랜치
+- feat/and/* : Android 기능을 개발하는 브랜치
+- feat/be/* : BackEnd 기능을 개발하는 브랜치
+
+### Git commit 규칙
+
+- fix : 버그, 오류 해결
+- feat : 새로운 기능 구현
+- docs : README나 WIKI 등의 문서 개정
+- refactor : 내부 로직은 변경 하지 않고 기존의 코드를 개선하는 리팩토링 시
+- chore : build와 관련된 부분, 패키지 매니저 설정 등 여러가지 production code와 무관한 부분들 수정
+- test : 테스트 코드 추가
+- init : 프로젝트 생성 및 초기화
+- setup : 프로젝트 관련 설정 변경
+
+### pull request 규칙
+
+제목 : 한 문장 요약
+본문 내용
+
+`Resolves #이슈번호`
+`## 진행 내용`
+`## 스크린샷 (선택)`
+
+담당 분야 리뷰어 요청하기
