@@ -28,6 +28,7 @@
 <h1>기획서</h1>
 <ul>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Feature-List">Feature List</a></li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">요구사항 명세서</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details><summary>주차별</summary>
