@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki">Docs</a></h1>
+<h1><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki">PriceGuard's Decuments</a></h1>
 <h1>Why</h1>
 <h2>손문기</h2>
 <ul>
