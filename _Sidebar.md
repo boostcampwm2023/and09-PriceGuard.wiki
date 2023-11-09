@@ -27,6 +27,7 @@
 </ul>
 <h1>기획서</h1>
 <ul>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Agenda">Agenda</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Feature-List">Feature List</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8">Design</a></li>
