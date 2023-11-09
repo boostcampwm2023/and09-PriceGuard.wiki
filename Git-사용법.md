@@ -1,7 +1,7 @@
 ### Git branch 전략
 
-- `main` : 개발이 완료된 산출물이 저장될 공간
-- `develop` : Android, Backend dev브랜치들이 merge될 브랜치
+- `release` : 배포가 진행되는 브랜치
+- `develop` : default 브랜치. Android, Backend dev브랜치들이 merge될 브랜치
 - `dev/and` : Android 관련 feature 브랜치에서 구현된 기능들이 merge될 브랜치
 - `dev/be` : BackEnd 관련 feature 브랜치에서 구현된 기능들이 merge될 브랜치
 - `feat/and/*` : Android 기능을 개발하는 브랜치
