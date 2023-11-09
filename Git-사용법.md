@@ -7,6 +7,8 @@
 - `feat/and/*` : Android 기능을 개발하는 브랜치
 - `feat/be/*` : BackEnd 기능을 개발하는 브랜치
 
+dev/and 와 dev/be의 병합 작업은 매주 팀 회고 시간 혹은 그 전에 진행한다. 반드시 양쪽 팀원 중 과반이 모인 상태에서 진행한다.
+
 ### Git commit 규칙
 
 - fix : 버그, 오류 해결
