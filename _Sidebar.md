@@ -57,6 +57,19 @@
 </ul>
 </div>
 </details>
+<h1>Mentoring</h1>
+<details><summary>주차별</summary>
+<div>
+<ul>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week1</h3></a></li>
+<li>week2</li>
+<li>week3</li>
+<li>week4</li>
+<li>week5</li>
+<li>week6</li>
+</ul>
+</div>
+</details>
 <h1>Retrospect</h1>
 <details><summary>Team</summary>
 <div>
