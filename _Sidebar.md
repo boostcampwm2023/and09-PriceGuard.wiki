@@ -20,15 +20,16 @@
 <ul>
 <li></li>
 </ul>
-<h1>Ground Rule</h1>
+<h1>Convention</h1>
 <ul>
-<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">팀 규칙</a></li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Ground Rules</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95">Git Convention</a></li>
 </ul>
 <h1>기획서</h1>
 <ul>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Feature-List">Feature List</a></li>
-<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">요구사항 명세서</a></li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a></li>
+<li>Design</li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details><summary>주차별</summary>
