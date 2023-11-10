@@ -88,7 +88,7 @@
 <ul>
 <li>손문기</li>
 <li>최병익</li>
-<li>강은호</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EA%B0%95%EC%9D%80%ED%98%B8">강은호</a></li>
 <li>박승준</li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-K017">박태완</a></li>
 </ul>
