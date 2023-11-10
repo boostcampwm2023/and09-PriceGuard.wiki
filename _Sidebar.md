@@ -74,7 +74,7 @@
 <details><summary>Team</summary>
 <div>
 <ul>
-<li>week1</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week1</a></li>
 <li>week2</li>
 <li>week3</li>
 <li>week4</li>
