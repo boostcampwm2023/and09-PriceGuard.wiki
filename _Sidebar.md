@@ -90,7 +90,7 @@
 <li>최병익</li>
 <li>강은호</li>
 <li>박승준</li>
-<li>박태완</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-K017">박태완</a></li>
 </ul>
 </div>
 </details>
