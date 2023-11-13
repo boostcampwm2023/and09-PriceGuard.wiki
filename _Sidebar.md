@@ -36,7 +36,7 @@
 <div>
 <ul>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">week1</a></li>
-<li>week2</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week2</a></li>
 <li>week3</li>
 <li>week4</li>
 <li>week5</li>
