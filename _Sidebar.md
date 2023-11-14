@@ -49,7 +49,7 @@
 <div>
 <ul>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week1</h3></a></li>
-<li>week2</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week2</a></li>
 <li>week3</li>
 <li>week4</li>
 <li>week5</li>
@@ -61,7 +61,7 @@
 <details><summary>주차별</summary>
 <div>
 <ul>
-<li><a href="https://www.notion.so/boostcamp-wm/week1-a119c7679fb24882ba8443c09c172a9b">week1</h3></a></li>
+<li><a href="https://www.notion.so/boostcamp-wm/week1-a119c7679fb24882ba8443c09c172a9b">week1</a></li>
 <li>week2</li>
 <li>week3</li>
 <li>week4</li>
