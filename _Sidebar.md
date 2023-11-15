@@ -62,7 +62,7 @@
 <div>
 <ul>
 <li><a href="https://www.notion.so/boostcamp-wm/week1-a119c7679fb24882ba8443c09c172a9b">week1</a></li>
-<li>week2</li>
+<li><a href="https://www.notion.so/boostcamp-wm/week2-d69b06b3474c46ca9c892419c526a134">week2</a></li>
 <li>week3</li>
 <li>week4</li>
 <li>week5</li>
