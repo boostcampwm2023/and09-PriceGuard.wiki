@@ -11,7 +11,7 @@
 <img width="800px" src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/27392567/d528f9a9-8729-4d39-9534-5dbf65c7c569" />
 
 
-dev/and 와 dev/be의 병합 작업은 매주 팀 회고 시간 혹은 그 전에 진행한다. 반드시 양쪽 팀원 중 과반이 모인 상태에서 진행한다.
+dev/and 와 dev/be의 병합 작업은 매주 목요일 11시에 진행한다. 반드시 양쪽 팀원 중 과반이 모인 상태에서 진행한다.
 
 ### Git commit 규칙
 
