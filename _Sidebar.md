@@ -33,7 +33,7 @@
 
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8">Design</a></li>
-<li><a href="https://drive.google.com/file/d/1a3_P7Y5av-Hp-zSbaKhHT3fp1T-RIiGS/view?usp=sharing">ERD</a></li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/ERD">ERD</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details><summary>주차별</summary>
