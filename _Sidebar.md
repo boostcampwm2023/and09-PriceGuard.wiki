@@ -54,7 +54,7 @@
 <ul>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week1</h3></a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week2</a></li>
-<li>week3</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/3주차-스크럼-회의">week3</a></li>
 <li>week4</li>
 <li>week5</li>
 <li>week6</li>
