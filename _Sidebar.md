@@ -24,6 +24,7 @@
 <ul>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Ground Rules</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95">Git Convention</a></li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Release">Git Convention</a></li>
 </ul>
 <h1>기획서</h1>
 <ul>
