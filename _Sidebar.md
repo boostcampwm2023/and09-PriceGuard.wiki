@@ -43,7 +43,7 @@
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">week1</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week2</a></li>
 <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/3주차-스프린트-계획">week3</a></li>
-<li>week4</li>
+<li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4주차-스프린트-계획">week4</a></li>
 <li>week5</li>
 <li>week6</li>
 </ul>
