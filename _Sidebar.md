@@ -69,7 +69,7 @@
 <li><a href="https://www.notion.so/boostcamp-wm/week1-a119c7679fb24882ba8443c09c172a9b">week1</a></li>
 <li><a href="https://www.notion.so/boostcamp-wm/week2-d69b06b3474c46ca9c892419c526a134">week2</a></li>
 <li><a href="https://www.notion.so/boostcamp-wm/week3-2085ef8bde3c47a4a15e6fae3c71180c">week3</a></li>
-<li>week4</li>
+<li><a href="https://www.notion.so/boostcamp-wm/week4-43e95414006b4c7188a66dd8401f08e3">week4</a></li>
 <li>week5</li>
 <li>week6</li>
 </ul>
