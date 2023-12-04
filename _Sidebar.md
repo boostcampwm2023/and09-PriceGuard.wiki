@@ -22,25 +22,17 @@
 </ul>
 <h1>Convention</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Ground Rules</a>
-    </li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95">Git
-            Convention</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Ground Rules</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95">Git Convention</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Release">Release</a></li>
 </ul>
 <h1>기획서</h1>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Agenda">Agenda</a></li>
-    <li><a href="https://docs.google.com/spreadsheets/d/1e1Z9YpHPZxcBZN2XBPeoaz88hDby6WG5jmMz8xjqMrU/edit?usp=sharing">Featured
-            List</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/1e1Z9YpHPZxcBZN2XBPeoaz88hDby6WG5jmMz8xjqMrU/edit?usp=sharing">FeaturedList</a></li>
     <li><a href="https://github.com/orgs/boostcampwm2023/projects/47">Tasks</a></li>
-
-    <li><a
-            href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a>
-    </li>
-    <li><a
-            href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8">Design</a>
-    </li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8">Design</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/ERD">ERD</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
@@ -48,15 +40,11 @@
     <summary>주차별</summary>
     <div>
         <ul>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">week1</a>
-            </li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week2</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D">week1</a></li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week2</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/3주차-스프린트-계획">week3</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4주차-스프린트-계획">week4</a></li>
-            <li>week5</li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week5</a></li>
             <li>week6</li>
         </ul>
     </div>
@@ -66,16 +54,10 @@
     <summary>주차별</summary>
     <div>
         <ul>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week1
-                    </h3></a></li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week2</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week1</a></li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week2</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/3주차-스크럼-회의">week3</a></li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week4</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">week4</a></li>
             <li>week5</li>
             <li>week6</li>
         </ul>
@@ -100,16 +82,10 @@
     <summary>Team</summary>
     <div>
         <ul>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week1</a>
-            </li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week2</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week1</a></li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week2</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/3주차-팀-회고">week3</a></li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week4</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">week4</a></li>
             <li>week5</li>
             <li>week6</li>
         </ul>
@@ -119,19 +95,11 @@
     <summary>Personal</summary>
     <div>
         <ul>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%86%90%EB%AC%B8%EA%B8%B0">손문기</a>
-            </li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%B5%9C%EB%B3%91%EC%9D%B5">최병익</a>
-            </li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EA%B0%95%EC%9D%80%ED%98%B8">강은호</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%86%90%EB%AC%B8%EA%B8%B0">손문기</a></li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EC%B5%9C%EB%B3%91%EC%9D%B5">최병익</a></li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-%EA%B0%95%EC%9D%80%ED%98%B8">강은호</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/개인회고-%E2%80%90-박승준">박승준</a></li>
-            <li><a
-                    href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-K017">박태완</a>
-            </li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-%E2%80%90-K017">박태완</a></li>
         </ul>
     </div>
 </details>
