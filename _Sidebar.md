@@ -6,7 +6,7 @@
 </ul>
 <h2>최병익</h2>
 <ul>
-    <li></li>
+    <li><a href="https://velog.io/@kdogs/HTTPS-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0feat.-Lets-Encrypt">HTTPS 적용하기(feat. Let's Encrypt)</a></li>
 </ul>
 <h2>강은호</h2>
 <ul>
