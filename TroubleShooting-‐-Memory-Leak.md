@@ -52,3 +52,21 @@ return when (response) {
 
 ![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/6c948e07-69fb-4667-8dca-c751737dbb5c)
 
+https://pinartechtips.com/5-most-common-android-memory-leaks/#3-recycler-view-adapter-memory-leaks
+
+
+```kotlin
+override fun onDestroyView() {
+    super.onDestroyView()
+    binding.rvRecommendedProduct.adapter = null
+    _listener = null
+    _binding = null
+}
+```
+
+JAVA 영역 18~26MB 사이로 유지
+
+![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c2d1cdd0-3c50-4f90-a241-8436d5ddc486)
+
+
+
