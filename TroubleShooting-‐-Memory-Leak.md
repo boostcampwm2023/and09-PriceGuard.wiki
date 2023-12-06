@@ -1,3 +1,12 @@
+https://square.github.io/leakcanary/getting_started/
+
+```
+dependencies {
+  // debugImplementation because LeakCanary should only run in debug builds.
+  debugImplementation 'com.squareup.leakcanary:leakcanary-android:2.12'
+}
+```
+
 ![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/707e7ab8-3c93-44be-98c3-03a17494f6ac)
 
 ```xml
