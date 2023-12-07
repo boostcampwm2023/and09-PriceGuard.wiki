@@ -1,4 +1,15 @@
-https://square.github.io/leakcanary/getting_started/
+## 문제 상황
+
+https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/77d83237-ad0f-46de-9c39-033aea848925
+
+![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/ba413108-7f16-40d4-9d63-6487bfdd5af6)
+
+다음과 같은 상황에서 메모리 릭이 발생했다.
+- 홈 화면에서 하단 네비게이션 바로 여러 번 화면을 이동한다.
+- Java Heap과 Native Heap이 GC 콜 이후에도 크기가 줄지 않고 계속 늘어난다.
+
+
+## 해결 과정
 
 ```
 dependencies {
@@ -7,62 +18,18 @@ dependencies {
 }
 ```
 
-![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/707e7ab8-3c93-44be-98c3-03a17494f6ac)
+멘토님과의 대화를 통해 LeakCanary를 통해 어디서 문제가 발생하는지 추적하는 방법을 채택했다.
+LeakCanary는 안드로이드 생명주기를 알고 Activity, Fragment, View, ViewModel이 파괴됐을 때 자동으로 감지하여 ObjectWatcher로 전달하게 된다. 
+파괴 후 5초 이내에 GC가 되지 않으면 retained 된 것으로 판단하여 이를 Logcat에 기록한다.
+retained 객체수가 임계값을 넘어가면 LeakCanary는 Java 힙 메모리 영역을 안드로이드 파일 시스템에 .hprof 파일로 덤프한다. 
+힙을 덤프하면 짧은 시간동안 앱이 정지되며, 이후 힙 메모리 분석을 통해 retained 객체들을 검사하고 분석하여 보여준다.
 
-```xml
-    <action
-        android:id="@+id/action_global_listFragment"
-        app:destination="@id/productListFragment"
-        app:popUpTo="@id/productListFragment"
-        app:popUpToInclusive="true" />
-    <action
-        android:id="@+id/action_global_recommendFragment"
-        app:destination="@id/recommendedProductFragment"
-        app:popUpTo="@id/recommendedProductFragment"
-        app:popUpToInclusive="true" />
-    <action
-        android:id="@+id/action_global_myPageFragment"
-        app:destination="@id/myPageFragment"
-        app:popUpTo="@id/myPageFragment"
-        app:popUpToInclusive="true" />
-```
+### Fragment
+<img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c7653968-f4df-442f-861f-dc03c7967837" width="300" height="600"/>
 
-
-
-context
-
-![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/34d1a722-af07-44c0-915a-e3ec27ace19e)
-
-```kotlin
-return when (response) {
-            is APIResult.Success -> {
-                RepositoryResult.Success(
-                    response.data.trackingList?.map { dto ->
-                        ProductData(
-                            dto.productName ?: "",
-                            dto.productCode ?: "",
-                            dto.shop ?: "",
-                            dto.imageUrl ?: "",
-                            dto.targetPrice ?: 0,
-                            dto.price ?: 0,
-                            GraphDataConverter().toDataset(dto.priceData)
-                        )
-                    } ?: listOf()
-                )
-            }
-
-            is APIResult.Error -> {
-                handleError(response.code, isRenewed) {
-                    getProductList(true)
-                }
-            }
-        }
-```
-
-![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/6c948e07-69fb-4667-8dca-c751737dbb5c)
-
-https://pinartechtips.com/5-most-common-android-memory-leaks/#3-recycler-view-adapter-memory-leaks
-
+조사 결과 프래그먼트 자체에서 누수가 발생하고 있었다.
+RecyclerView에서 adapter와 콜백 전달을 위해 Listener 인터페이스를 사용하고 있었는데,
+이 객체들이 Fragment의 생명주기 종료 이후에도 살아남아 참조를 하고 있어 문제가 발생했다.
 
 ```kotlin
 override fun onDestroyView() {
@@ -73,9 +40,25 @@ override fun onDestroyView() {
 }
 ```
 
-JAVA 영역 18~26MB 사이로 유지
+다음과 같이 어댑터와 인터페이스 리스너를 모두 onDestoryView에서 null로 초기화했다.
+이제 더 이상 Fragment 라이프사이클 이후 메모리에 남지 않아도 된다.
 
-![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c2d1cdd0-3c50-4f90-a241-8436d5ddc486)
+![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/01e39d80-1330-4813-8d9e-4bd699bcbaa8)
+
+문제 해결 이후 더 이상 Fragment로 인한 누수는 없어졌고, GC 콜 빈도나 메모리 사용량이 눈에 띄게 감소했다.
+BottomNavigatorView에서 Navigate 콜을 반복적으로 호출하는 시나리오에서
+어댑터와 리스너 초기화를 하지 않을 경우 Java Heap 63MB, Native Heap 104.6MB의 메모리가 최종적으로 할당되지만,
+어댑터와 리스너 초기화를 할 경우 Java Heap 29.8MB, Native Heap 36.3MB의 메모리가 최종적으로 할당된다.
+GC 콜도 9회에서 16회로 증가했다.
+
+### SwipeRefreshLayout
+
+<img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/7af8eb7b-763f-453c-a68d-e4efdf4c7fd8" width="300" height="600"/>
+
+또 다른 문제로 SwipeRefreshLayout에서 발생하는 문제이다.
 
 
+## 참고 자료
+- https://leveloper.tistory.com/197
+- https://pinartechtips.com/5-most-common-android-memory-leaks/#3-recycler-view-adapter-memory-leaks
 
