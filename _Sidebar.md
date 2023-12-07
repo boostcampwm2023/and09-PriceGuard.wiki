@@ -11,6 +11,7 @@
 <h2>강은호</h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/TroubleShooting-%E2%80%90-Navigation-%EB%B0%B1%EC%8A%A4%ED%83%9D-%EC%98%A4%EB%A5%98">Trouble Shooting - Navigation Error</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/TroubleShooting-%E2%80%90-Memory-Leak">Trouble Shooting - Memory Leak</a></li>
 </ul>
 <h2>박승준</h2>
 <ul>
