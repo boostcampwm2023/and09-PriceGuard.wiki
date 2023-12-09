@@ -14,7 +14,8 @@ https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/77d83237-ad0
 ```
 dependencies {
   // debugImplementation because LeakCanary should only run in debug builds.
-  debugImplementation 'com.squareup.leakcanary:leakcanary-android:2.12'
+  
+  debugImplementation("com.squareup.leakcanary:leakcanary-android:2.12")
 }
 ```
 
