@@ -60,6 +60,13 @@ GC 콜도 9회에서 16회로 증가했다.
 구글링을 통해 알아보니 이전부터 메모리 릭 문제가 있었던 라이브러리인 것 같다.
 뷰모델을 지우고 테스트해봐도 메모리 릭이 발생하는 걸 보면 자체적인 문제일 가능성이 높아보였다.
 
+https://stackoverflow.com/questions/56796929/memory-leak-with-swiperefreshlayout
+
+가장 먼저 시도해 본 것은 위 링크의 내용이다.
+내용대로 onResume에서만 활성화를 시켜보았으나 큰 소득은 없었다.
+
+
+
 ## 참고 자료
 - https://leveloper.tistory.com/197
 - https://pinartechtips.com/5-most-common-android-memory-leaks/#3-recycler-view-adapter-memory-leaks
