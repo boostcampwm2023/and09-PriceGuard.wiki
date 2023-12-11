@@ -29,7 +29,7 @@ retained 객체수가 임계값을 넘어가면 LeakCanary는 Java 힙 메모리
  
 힙을 덤프하면 짧은 시간동안 앱이 정지되며, 이후 힙 메모리 분석을 통해 retained 객체들을 검사하고 분석하여 보여준다.
 
-### Context
+### 로그인/회원가입 화면
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/214acdb4-2838-455c-ae0d-10dbf61f8cc6" width="300" height="600"/>
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/3ecd32f5-417a-4651-a591-48f0d3272072" width="300" height="600"/>
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/6c23c02e-c521-456c-ba21-52f913add993" width="300" height="600"/>
@@ -72,7 +72,7 @@ circularProgressIndicator의 애니메이션을 onDestory에서 멈추는 코드
 
 위 코드로 변경 후 다시 테스트한 결과 더 이상 로그인 화면과 회원가입 화면에서는 메모리 누수가 발생하지 않았다.
 
-### Fragment
+### 상품 목록/인기 상품 화면
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c7653968-f4df-442f-861f-dc03c7967837" width="300" height="600"/>
 
 상품 목록 화면 프래그먼트에서도 누수가 발생하고 있었다.
