@@ -49,19 +49,21 @@ retained 객체수가 임계값을 넘어가면 LeakCanary는 Java 힙 메모리
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c7653968-f4df-442f-861f-dc03c7967837" width="300" height="600"/>
 
 상품 목록 화면 프래그먼트에서도 누수가 발생하고 있었다.
-RecyclerView에서 adapter와 콜백 전달을 위해 Listener 인터페이스를 사용하고 있었는데,
-이 객체들이 Fragment의 생명주기 종료 이후에도 살아남아 참조를 하고 있어 문제가 발생했다.
+
+해당 화면에서 RecyclerView를 구현하기 위해 adapter를 설정하고 있었는데,
+
+RecyclerView 어댑터를 설정하면 양방향 통신 방법이 설정된다. 
+
+해당 연결을 정리하지 않으면 가비지 수집기가 RecyclerView를 지울 수 없으므로 메모리 누수가 발생하게 되는 것이다.
 
 ```kotlin
 override fun onDestroyView() {
     super.onDestroyView()
     binding.rvRecommendedProduct.adapter = null
-    _listener = null
-    _binding = null
 }
 ```
 
-다음과 같이 어댑터와 인터페이스 리스너를 모두 onDestoryView에서 null로 초기화했다.
+다음과 같이 어댑터를 모두 onDestoryView에서 null로 초기화했다.
 
 이제 더 이상 Fragment 라이프사이클 이후 메모리에 남지 않아도 된다.
 
