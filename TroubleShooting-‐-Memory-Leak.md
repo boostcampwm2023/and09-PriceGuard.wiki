@@ -72,6 +72,55 @@ circularProgressIndicator의 애니메이션을 onDestory에서 멈추는 코드
 
 위 코드로 변경 후 다시 테스트한 결과 더 이상 로그인 화면과 회원가입 화면에서는 메모리 누수가 발생하지 않았다.
 
+
+### 상품 추가 도움말 화면
+![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/83ad0814-fb91-4d6c-a35e-647968197bbe)
+
+다음으로 발생한 메모리 누수는 상품 추가 도움말 화면이다.
+
+해당 Fragment는 WebView를 사용하는데, 여기서 누수가 발생한 것으로 보인다.
+
+```kotlin
+override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+
+    binding = ActivityLinkHelperWebViewBinding.inflate(layoutInflater)
+    setContentView(binding.root)
+
+    webView = WebView(this)
+    webView.loadUrl("https://info-kr.priceguard.app/")
+    binding.wbLinkHelper.addView(webView)
+}
+
+override fun onDestroy() {
+    super.onDestroy()
+    binding.wbLinkHelper.removeAllViews()
+    webView.clearHistory()
+    webView.clearCache(true)
+    webView.loadUrl("about:blank")
+    webView.pauseTimers()
+    webView.destroy()
+}
+```
+
+Activity가 제거될 때 되면 WebView는 계속해서 Activity에 대한 참조를 유지하므로 활동이 메모리에서 제거되지 않는다.
+
+이렇게 될 경우 메모리 누수가 발생하게 된다. 
+
+이를 방지하기 위해 웹뷰를 xml에서 만들도록 하지 않고 코드에서 생성하여 이를 연결하는 방법을 택했다.
+
+<img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/876ccfd8-808a-414e-9b37-ebe0411edf54" width="300" height="600"/>
+
+https://issuetracker.google.com/issues/273117792#comment4
+
+실제로 누수는 어느정도 잡혔지만, 여전히 LeakCanary가 메모리 누수를 경고하고 있다.
+
+이유를 찾는 도중 현재 삼성 기기 중 안드로이드 13버전에 OneUI 5버전에서 LeakCanary 사용 시 누수가 발생한다는 이슈를 발견하였다.
+
+현 상황과 같은 상황이라 생각했고, 여러 번의 테스트 결과 프로파일링에서 심각한 스파이크나 점진적인 힙 영역 증가는 없었다.
+
+따라서 팀과 의논을 통해 해당 이슈에 대한 탐색은 여기서 중단하였다.
+
 ### 상품 목록/인기 상품 화면
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c7653968-f4df-442f-861f-dc03c7967837" width="300" height="600"/>
 
@@ -114,4 +163,4 @@ GC 콜도 9회에서 16회로 증가했다.
 ## 참고 자료
 - https://leveloper.tistory.com/197
 - https://pinartechtips.com/5-most-common-android-memory-leaks/#3-recycler-view-adapter-memory-leaks
-
+- https://stackoverflow.com/questions/3130654/memory-leak-in-webview
