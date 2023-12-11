@@ -36,14 +36,41 @@ retained 객체수가 임계값을 넘어가면 LeakCanary는 Java 힙 메모리
 
 사용자가 경험하는 첫 누수 발생 화면은 로그인 및 회원가입 화면이었다.
 
-확인 결과, context 참조가 잘못되어 생기는 것으로 보였다.
+로그인 화면과 회원가입 화면에서는 API 응답시간 동안 원형으로 돌아가는 로딩 아이콘을 사용하는데,
+
+해당 아이콘을 그리는 부분에서 메모리 누수가 발생했다.
 
 ```kotlion
+private lateinit var circularProgressIndicator: IndeterminateDrawable<CircularProgressIndicatorSpec>
+...
+override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+    with(binding) {
+        viewModel = loginViewModel
+    }
+    circularProgressIndicator = getCircularProgressIndicatorDrawable(this@LoginActivity)
+    initListener()
+    collectEvent()
+    setContentView(binding.root)
+}
+...
+override fun onDestroy() {
+    super.onDestroy()
+    circularProgressIndicator.stop()
+}
 ```
 
-누수 발생 원인은
+누수 발생 원인은 애니메이션이 종료되지 않았기 때문이다.
 
+해당 애니메이션이 들어있는 아이콘을 만들어 사용한 후 null로 참조를 없앴지만,
 
+실제로 애니메이션을 담은 객체는 멈추지 않고 계속 돌아가게 된다.
+
+이 때 애니메이션이 실행되기 위해 context를 참조하는데 이 과정에서 누수가 발생한 것이었다.
+
+circularProgressIndicator의 애니메이션을 onDestory에서 멈추는 코드를 작성하여 추가하였다.
+
+위 코드로 변경 후 다시 테스트한 결과 더 이상 로그인 화면과 회원가입 화면에서는 메모리 누수가 발생하지 않았다.
 
 ### Fragment
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/c7653968-f4df-442f-861f-dc03c7967837" width="300" height="600"/>
@@ -81,21 +108,6 @@ GC 콜도 9회에서 16회로 증가했다.
 
 ### SwipeRefreshLayout
 
-<img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/7af8eb7b-763f-453c-a68d-e4efdf4c7fd8" width="300" height="600"/>
-
-또 다른 문제로 SwipeRefreshLayout에서 발생하는 문제이다.
-
-Fragment에서 SwipeRefreshLayout를 사용할 경우 메모리 누수가 발생했다.
-
-구글링을 통해 알아보니 이전부터 메모리 릭 문제가 있었던 라이브러리인 것 같다.
-
-뷰모델을 지우고 테스트해봐도 메모리 릭이 발생하는 걸 보면 자체적인 문제일 가능성이 높아보였다.
-
-https://stackoverflow.com/questions/56796929/memory-leak-with-swiperefreshlayout
-
-가장 먼저 시도해 본 것은 위 링크의 내용이다.
-
-내용대로 onResume에서만 활성화를 시켜보았으나 큰 소득은 없었다.
 
 
 
