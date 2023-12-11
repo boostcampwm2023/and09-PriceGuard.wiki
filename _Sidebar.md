@@ -1,5 +1,9 @@
 <h1><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki">PriceGuard's Documents</a></h1>
 <h1>Why</h1>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%ED%8C%90%EB%8B%A8-%EA%B7%BC%EA%B1%B0">안드로이드 - 기술적 판단 근거</a></li>
+    <li>백엔드 - 기술적 판단 근거</li>
+</ul>
 <h2>손문기</h2>
 <ul>
     <li><a href="https://velog.io/@mks1103/JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0">JWT로 인증 처리하기</a></li>
