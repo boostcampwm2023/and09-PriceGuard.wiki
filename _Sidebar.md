@@ -2,7 +2,7 @@
 <h1>Why</h1>
 <h2>손문기</h2>
 <ul>
-    <li></li>
+    <li><a href="https://velog.io/@mks1103/JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0">JWT로 인증 처리하기</a></li>
 </ul>
 <h2>최병익</h2>
 <ul>
@@ -45,7 +45,7 @@
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/3주차-스프린트-계획">week3</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/4주차-스프린트-계획">week4</a></li>
             <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week5</a></li>
-            <li>week6</li>
+            <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">week6</a></li>
         </ul>
     </div>
 </details>
