@@ -57,6 +57,7 @@ GC 콜도 9회에서 16회로 증가했다.
 <img src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/7af8eb7b-763f-453c-a68d-e4efdf4c7fd8" width="300" height="600"/>
 
 또 다른 문제로 SwipeRefreshLayout에서 발생하는 문제이다.
+Fragment에서 SwipeRefreshLayout를 사용할 경우 메모리 누수가 발생했다.
 구글링을 통해 알아보니 이전부터 메모리 릭 문제가 있었던 라이브러리인 것 같다.
 뷰모델을 지우고 테스트해봐도 메모리 릭이 발생하는 걸 보면 자체적인 문제일 가능성이 높아보였다.
 
