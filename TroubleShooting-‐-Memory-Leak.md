@@ -155,11 +155,6 @@ BottomNavigatorView에서 Navigate 콜을 반복적으로 호출하는 시나리
 
 GC 콜도 9회에서 16회로 증가했다.
 
-### SwipeRefreshLayout
-
-
-
-
 ## 참고 자료
 - https://leveloper.tistory.com/197
 - https://pinartechtips.com/5-most-common-android-memory-leaks/#3-recycler-view-adapter-memory-leaks
