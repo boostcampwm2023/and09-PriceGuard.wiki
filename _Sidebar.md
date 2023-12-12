@@ -37,6 +37,7 @@
 <h2>박승준</h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/테마-변경-(compose-vs-xml)">테마 변경(compose vs xml)</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/CoroutineScope-launch">CoroutineScope launch</a></li>
 </ul>
 <h2>박태완</h2>
 <ul>
