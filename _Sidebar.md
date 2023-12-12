@@ -1,9 +1,24 @@
 <h1><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki">PriceGuard's Documents</a></h1>
-<h1>Why</h1>
+<h1>기획서</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%ED%8C%90%EB%8B%A8-%EA%B7%BC%EA%B1%B0">안드로이드 - 기술적 판단 근거</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%ED%8C%90%EB%8B%A8-%EA%B7%BC%EA%B1%B0">백엔드 - 기술적 판단 근거</a></li>
+    <li><a href="https://docs.google.com/spreadsheets/d/1e1Z9YpHPZxcBZN2XBPeoaz88hDby6WG5jmMz8xjqMrU/edit?usp=sharing">Featured List</a></li>
+    <li><a href="https://github.com/orgs/boostcampwm2023/projects/47">Tasks</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8">Design</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/ERD">ERD</a></li>
 </ul>
+<h1>Convention</h1>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Ground Rules</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95">Git Convention</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Release">Release</a></li>
+</ul>
+<h1>의사 결정 기록</h1>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%ED%8C%90%EB%8B%A8-%EA%B7%BC%EA%B1%B0">안드로이드</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%E2%80%90-%EA%B8%B0%EC%88%A0%EC%A0%81-%ED%8C%90%EB%8B%A8-%EA%B7%BC%EA%B1%B0">백엔드</a></li>
+</ul>
+<h1>문제 해결 기록</h1>
 <h2>손문기</h2>
 <ul>
     <li><a href="https://velog.io/@mks1103/JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0">JWT로 인증 처리하기</a></li>
@@ -25,20 +40,6 @@
 <ul>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-0/">그래프 라이브러리 0. 기획, 자료구조</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-1/">그래프 라이브러리 1. 커스텀 뷰 만들기</a></li>
-</ul>
-<h1>Convention</h1>
-<ul>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">Ground Rules</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B2%95">Git Convention</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Release">Release</a></li>
-</ul>
-<h1>기획서</h1>
-<ul>
-    <li><a href="https://docs.google.com/spreadsheets/d/1e1Z9YpHPZxcBZN2XBPeoaz88hDby6WG5jmMz8xjqMrU/edit?usp=sharing">Featured List</a></li>
-    <li><a href="https://github.com/orgs/boostcampwm2023/projects/47">Tasks</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">Requirements</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8">Design</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/ERD">ERD</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details>
