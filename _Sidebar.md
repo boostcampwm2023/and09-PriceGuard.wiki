@@ -23,7 +23,8 @@
 </ul>
 <h2>박태완</h2>
 <ul>
-    <li></li>
+    <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-0/">그래프 라이브러리 0. 기획, 자료구조</a></li>
+    <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-1/">그래프 라이브러리 1. 커스텀 뷰 만들기</a></li>
 </ul>
 <h1>Convention</h1>
 <ul>
