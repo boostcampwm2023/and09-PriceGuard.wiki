@@ -144,17 +144,16 @@ override fun onDestroyView() {
 
 이제 더 이상 Fragment 라이프사이클 이후 메모리에 남지 않아도 된다.
 
-![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/01e39d80-1330-4813-8d9e-4bd699bcbaa8)
+![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/8778f83c-d492-41f7-ba47-316ef1c134d5)
 
-문제 해결 이후 더 이상 Fragment로 인한 누수는 없어졌고, GC 콜 빈도나 메모리 사용량이 눈에 띄게 감소했다.
+문제 해결 이후 더 이상 Fragment로 인한 누수는 없어졌다.
 
 BottomNavigatorView에서 Navigate 콜을 반복적으로 호출하는 시나리오에서
 
 어댑터와 리스너 초기화를 하지 않을 경우 Java Heap 63MB, Native Heap 104.6MB의 메모리가 최종적으로 할당되지만,
 
-어댑터와 리스너 초기화를 할 경우 Java Heap 29.8MB, Native Heap 36.3MB의 메모리가 최종적으로 할당된다.
+어댑터와 리스너 초기화를 할 경우 Java Heap은 15~25MB, Native Heap 28~33MB 사이에서 메모리가 유지된다.
 
-GC 콜도 9회에서 16회로 증가했다.
 
 ## 참고 자료
 - https://leveloper.tistory.com/197
