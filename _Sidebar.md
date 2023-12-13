@@ -40,6 +40,7 @@
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/테마-변경-(compose-vs-xml)">테마 변경(compose vs xml)</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/CoroutineScope-launch">CoroutineScope launch</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/그래프-라이브러리-5.-터치,-상호작용>그래프 라이브러리 5. 터치, 상호작용</a></li>
 </ul>
 <h2>박태완</h2>
 <ul>
