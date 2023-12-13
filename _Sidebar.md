@@ -34,19 +34,20 @@
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/TroubleShooting-%E2%80%90-Navigation-%EB%B0%B1%EC%8A%A4%ED%83%9D-%EC%98%A4%EB%A5%98">Trouble Shooting - Navigation Error</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/TroubleShooting-%E2%80%90-Memory-Leak">Trouble Shooting - Memory Leak</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%85%8C%EB%A7%88-%EC%A0%81%EC%9A%A9">안드로이드 테마 적용</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B7%B8%EB%9E%98%ED%94%84-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%85%ED%9E%88%EA%B8%B0">그래프 라이브러리 4. 그래프 테마 적용</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/%EA%B7%B8%EB%9E%98%ED%94%84-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9E%85%ED%9E%88%EA%B8%B0">그래프 라이브러리 4. 그래프 테마 적용하기</a></li>
 </ul>
 <h2>박승준</h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/테마-변경-(compose-vs-xml)">테마 변경(compose vs xml)</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/CoroutineScope-launch">CoroutineScope launch</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/그래프-라이브러리-5.-터치,-상호작용">그래프 라이브러리 5. 터치, 상호작용</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/그래프-라이브러리-5.-터치,-상호작용">그래프 라이브러리 5. 터치, 상호작용 처리하기</a></li>
 </ul>
 <h2>박태완</h2>
 <ul>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-0/">그래프 라이브러리 0. 기획, 자료구조</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-1/">그래프 라이브러리 1. 커스텀 뷰 만들기</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-2/">그래프 라이브러리 2. 그래프 축 그리기</a></li>
+    <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-3/">그래프 라이브러리 3. 그래프 데이터터 그리기</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details>
