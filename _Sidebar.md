@@ -47,7 +47,7 @@
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-0/">그래프 라이브러리 0. 기획, 자료구조</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-1/">그래프 라이브러리 1. 커스텀 뷰 만들기</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-2/">그래프 라이브러리 2. 그래프 축 그리기</a></li>
-    <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-3/">그래프 라이브러리 3. 그래프 데이터터 그리기</a></li>
+    <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-3/">그래프 라이브러리 3. 그래프 데이터 그리기</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details>
