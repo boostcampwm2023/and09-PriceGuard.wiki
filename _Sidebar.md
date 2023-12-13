@@ -44,6 +44,7 @@
 </ul>
 <h2>박태완</h2>
 <ul>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Troubleshooting-%E2%80%90-RecyclerView%EC%9D%98-View%EA%B0%80-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%B0%96%EC%9C%BC%EB%A1%9C-%EB%B2%97%EC%96%B4%EB%82%98%EB%A9%B4-%EA%B0%92%EC%9D%B4-%EB%B0%94%EB%80%8C%EB%8A%94-%ED%98%84%EC%83%81">TroubleShooting - RecyclerView의 View가 스크롤 밖으로 벗어났다 오면 값이 바뀌는 현상</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-0/">그래프 라이브러리 0. 기획, 자료구조</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-1/">그래프 라이브러리 1. 커스텀 뷰 만들기</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-2/">그래프 라이브러리 2. 그래프 축 그리기</a></li>
