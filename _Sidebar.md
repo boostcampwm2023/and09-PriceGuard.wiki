@@ -50,6 +50,7 @@
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-2/">그래프 라이브러리 2. 그래프 축 그리기</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-3/">그래프 라이브러리 3. 그래프 데이터 그리기</a></li>
     <li><a href="https://blog.chungjungsoo.dev/dev-posts/graph-library-6/">그래프 라이브러리 6. Maven Central에 배포하기</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Deeplink-%EC%A7%80%EC%9B%90-%EB%B0%8F-Deeplink-%EC%9D%B4%EB%8F%99%EC%9A%A9-%EC%9B%B9%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0">Deeplink 지원 및 Deeplink 이동용 웹페이지 구축하기</a></li>
 </ul>
 <h1>스프린트 계획 회의</h1>
 <details>
