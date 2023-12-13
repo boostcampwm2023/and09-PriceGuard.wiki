@@ -5,8 +5,9 @@ https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/77d83237-ad0
 ![image](https://github.com/boostcampwm2023/and09-PriceGuard/assets/37584805/ba413108-7f16-40d4-9d63-6487bfdd5af6)
 
 다음과 같은 상황에서 메모리 릭이 발생했다.
-- 홈 화면에서 하단 네비게이션 바로 여러 번 화면을 이동한다.
-- Java Heap과 Native Heap이 GC 콜 이후에도 크기가 줄지 않고 계속 늘어난다.
+1. 홈 화면에서 하단 네비게이션 바로 여러 번 화면을 이동할 경우, Java Heap과 Native Heap이 GC 콜 이후에도 크기가 줄지 않고 계속 늘어난다.
+2. 로그인/회원가입 화면에서 로그인 성공 똔느 실패 시 메모리 누수가 발생한다.
+3. 웹뷰를 사용하는 로직에서 웹뷰가 닫힐 경우 메모리 누수가 발생한다.
 
 
 ## 해결 과정
