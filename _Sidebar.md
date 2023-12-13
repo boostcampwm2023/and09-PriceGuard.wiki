@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki">PriceGuard's Documents</a></h1>
-<h1>기획서</h1>
+<h1>기획</h1>
 <ul>
     <li><a href="https://docs.google.com/spreadsheets/d/1e1Z9YpHPZxcBZN2XBPeoaz88hDby6WG5jmMz8xjqMrU/edit?usp=sharing">Featured List</a></li>
     <li><a href="https://github.com/orgs/boostcampwm2023/projects/47">Tasks</a></li>
