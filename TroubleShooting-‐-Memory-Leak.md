@@ -152,7 +152,7 @@ BottomNavigatorView에서 Navigate 콜을 반복적으로 호출하는 시나리
 
 어댑터와 리스너 초기화를 하지 않을 경우 Java Heap 63MB, Native Heap 104.6MB의 메모리가 최종적으로 할당되지만,
 
-어댑터와 리스너 초기화를 할 경우 Java Heap은 15~25MB, Native Heap 28~33MB 사이에서 메모리가 유지된다.
+어댑터와 리스너 초기화를 할 경우 Java Heap은 15 ~ 25MB, Native Heap 28 ~ 33MB 사이에서 메모리가 유지된다.
 
 
 ## 참고 자료
