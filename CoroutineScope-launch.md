@@ -2,7 +2,7 @@
 
 lifecycleScope.launch {} 와 같은 코드를 작성하면 main 스레드에서 동작 한다.
 
-그러면 lifecycleScope.launch {}와 lifecycleScope.launch(Dispatchers.Main) {} 코드는 동일한가?
+그러면 lifecycleScope.launch {}와 lifecycleScope.launch(Dispatchers.Main) {} 코드는 완전히 동일한가?
 
 결론부터 말하면 동일하지 않다.
 
