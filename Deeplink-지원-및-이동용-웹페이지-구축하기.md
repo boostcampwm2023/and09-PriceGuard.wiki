@@ -94,6 +94,88 @@ const generateDeepLink = (code: string): URL => {
 }
 ```
 
+```typescript
+const Direct11st: React.FC = () => {
+  const { search } = useLocation()
+
+  const values = queryString.parse(search)
+
+  return (
+    <div className="direct11stContainer">
+      <div className="centerContainer">
+        <LogoImage />
+        {values.code === undefined ? (
+          <DownloadButton />
+        ) : (
+          <DeepLinkButton
+            link={generateDeepLink(values.code as string)}
+            supported={isAndroid}
+          />
+        )}
+        <GitHubStarButton />
+      </div>
+    </div>
+  )
+}
+```
+
+`react-router-dom`를 이용하여 Route를 지정하고, 나머지 route는 404 처리해준다.
+
+```typescript
+const Direct11st = React.lazy(() => import('./11st/Direct11st'))
+const NotFound = React.lazy(() => import('./error/NotFound'))
+
+const App = () => {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route
+          path="/11st"
+          element={
+            <React.Suspense fallback={<></>}>
+              <Direct11st />
+            </React.Suspense>
+          }
+        />
+        <Route
+          path="*"
+          element={
+            <React.Suspense fallback={<></>}>
+              <NotFound />
+            </React.Suspense>
+          }
+        />
+      </Routes>
+    </BrowserRouter>
+  )
+}
+```
+
+PriceGuard는 Material Design을 최대한 반영한 앱이기 때문에, 웹페이지도 살짝 Material스럽게 CSS로 꾸며주면 끝이다.
+
+
+<img width="1154" alt="image" src="https://github.com/boostcampwm2023/and09-PriceGuard/assets/27392567/07e0baae-e9a1-4823-b8a3-aaeb95061b38">
+
+<br />
+<br />
+<br />
+<br />
+<br />
+
+## 결과 확인
+
+**앱이 설치되어 있을때**
+
+https://github.com/boostcampwm2023/and09-PriceGuard/assets/27392567/a52cf9fd-fef2-48ee-99f2-27e74d8a19ba
+
+
+
+**앱이 설치 되어있지 않을때**
+
+https://github.com/boostcampwm2023/and09-PriceGuard/assets/27392567/00775abb-aeae-4faa-8529-6e542b499799
+
+
 
 
 
