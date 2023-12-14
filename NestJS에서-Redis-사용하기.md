@@ -11,7 +11,7 @@
 get, set과 같은 기본적인 명령어만 사용 가능하였고, redis의 다양한 자료구조를 사용하는 것도 불가하였습니다. 
 
 ### ioredis, @liaoliaots/nestjs-redis 모듈
-위와 같은 문제를 해결하기 위해 NestJS에서 redis 자체를 사용하기 위해 ioredis와 [@lioliaots/nestjs-redis](https://www.npmjs.com/package/@liaoliaots/nestjs-redis#usage) 모듈을 사용하기로 하였습니다. 
+위와 같은 문제를 해결하기 위해 NestJS에서 redis 자체를 사용하기 위해 ioredis와 [@lioliaots/nestjs-redis](https://www.npmjs.com/package/@liaoliaots/nestjs-redis) 모듈을 사용하기로 하였습니다. 
 @liaoliaots/nestjs-redis는 npm 주간 다운로드수가 5만건 이상이어서 안전성이 보장되어있다고 생각하여 사용하게 되었습니다.
 
 하지만 install 하는 과정에서 충돌이 발생하였고, 이를 해결하기 위해 @liaoliaots/nestjs-redis의 [github issue](https://github.com/liaoliaots/nestjs-redis/issues/516)를 참고하였습니다.
