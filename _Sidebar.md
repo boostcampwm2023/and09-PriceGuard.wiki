@@ -23,6 +23,7 @@
 <ul>
     <li><a href="https://velog.io/@mks1103/JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0">JWT로 인증 처리하기</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/Cache-%EC%A0%81%EC%9A%A9%EA%B8%B0">Cache 적용 기록</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/NestJS%EC%97%90%EC%84%9C-Redis-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">NestJS에서 Redis 사용하기</a></li>
 </ul>
 <h2>최병익</h2>
 <ul>
