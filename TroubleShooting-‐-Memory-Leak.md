@@ -154,6 +154,17 @@ BottomNavigatorView에서 Navigate 콜을 반복적으로 호출하는 시나리
 
 어댑터와 리스너 초기화를 할 경우 Java Heap은 15 ~ 25MB, Native Heap 28 ~ 33MB 사이에서 메모리가 유지된다.
 
+++추가
+
+```
+Fragment에서 Adapter를 onViewCreated 할때 마다 생성하고있네요. 아까 메모리 릭은 재사용하는 형태로 adapter는 1회 만들고, 이걸 view에 적용만 했다면 메모리 문제가 조금 더 빨리 해결할 수 있지 않을까 생각드네요. Fragment view lifecycle 참고.(구글 binding을 nullable로 하는 이유와 같긴합니다.)
+```
+
+다음과 같은 현업자의 피드백이 있었다.
+
+말씀하신 내용대로 adapter를 캐싱하여 실행 중 한 번만 생성하고 재사용하도록 했으면 훨씬 더 깔끔하게 머모리 관리가 되었을 것 같다.
+
+추후 리팩토링 과정에 반영해야겠다.
 
 ## 참고 자료
 - https://leveloper.tistory.com/197
