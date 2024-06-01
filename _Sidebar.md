@@ -43,7 +43,7 @@
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/CoroutineScope-launch">CoroutineScope launch</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/그래프-라이브러리-5.-터치,-상호작용">그래프 라이브러리 5. 터치, 상호작용 처리하기</a></li>
     <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/차트-라이브러리-메모리-누수-점검">차트 라이브러리 메모리 누수 점검</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/안드로이드-커스텀-뷰-%E2%80%90-반원-슬라이 더">커스텀 뷰 - 반원 슬라이더</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and09-PriceGuard/wiki/안드로이드-커스텀-뷰-%E2%80%90-반원-슬라이더">커스텀 뷰 - 반원 슬라이더</a></li>
 </ul>
 <h2>박태완</h2>
 <ul>
